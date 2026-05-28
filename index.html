@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alphart, tienda online de personalizados. Regalos, detalles y productos creativos hechos a tu estilo.">
+  <title>Alphart | Tienda Online</title>
+
+  <!-- Fuentes e iconos externos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar glass-shell" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Alphart inicio">
+        <!-- Edita esta ruta si cambias el archivo del logo -->
+        <img src="assets/logo-alphart.png" alt="Logo de Alphart" class="brand-logo">
+        <span>Alphart</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="primary-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#acerca">Acerca de</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-content">
+        <div class="logo-wrap">
+          <!-- Logo principal de la portada -->
+          <img src="assets/logo-alphart.png" alt="Alphart personalizados" class="hero-logo">
+        </div>
+
+        <p class="eyebrow">Personalizados con estilo propio</p>
+        <h1>Tienda online de regalos personalizados</h1>
+        <p class="hero-copy">
+          Creamos detalles únicos para sorprender, emprender y celebrar con colores que hablan por tu marca.
+        </p>
+
+        <div class="category-row" id="homeCategories" aria-label="Categorías destacadas">
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section reveal" id="catalogo" aria-live="polite">
+      <div class="section-inner">
+        <div class="catalog-panel glass-shell">
+          <div class="catalog-heading">
+            <div>
+              <p class="eyebrow">Catálogo Alphart</p>
+              <h2 id="catalogTitle">Elegí una categoría</h2>
+            </div>
+            <p id="catalogDescription">
+              Explorá productos personalizados por categoría y hacé tu pedido directo por WhatsApp.
+            </p>
+          </div>
+
+          <div id="catalogBreadcrumb" class="catalog-breadcrumb" hidden></div>
+          <div id="catalogContent" class="catalog-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section reveal" id="acerca">
+      <div class="section-inner about-grid">
+        <article class="about-copy glass-shell">
+          <p class="eyebrow">Acerca de Alphart</p>
+          <h2>Detalles personalizados para momentos que merecen algo distinto</h2>
+          <p>
+            Alphart es una tienda online de productos personalizados pensada para convertir ideas en regalos memorables.
+            Diseñamos piezas con una estética alegre, moderna y cuidada, ideales para fechas especiales, marcas,
+            emprendimientos y personas que quieren regalar algo con identidad.
+          </p>
+          <a class="primary-action" href="#contacto">
+            <span>Hacer un pedido</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <div class="about-visual glass-shell" aria-label="Imagen de marca Alphart">
+          <!-- Puedes reemplazar esta imagen por una foto de productos -->
+          <img src="assets/logo-alphart.png" alt="Logo Alphart sobre vidrio">
+          <div class="floating-chip chip-one">Hecho a medida</div>
+          <div class="floating-chip chip-two">Diseño creativo</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section reveal" id="contacto">
+      <div class="section-inner contact-inner">
+        <p class="eyebrow">Estamos cerca</p>
+        <h2>Contáctanos</h2>
+
+        <div class="social-grid" aria-label="Redes sociales de Alphart">
+          <!-- Edita estos enlaces si cambian tus redes sociales -->
+          <a class="social-card glass-shell" href="https://wa.me/message/RFY3EHKULJS5H1" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp">
+            <i class="fa-brands fa-whatsapp" data-fallback="W" aria-hidden="true"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a class="social-card glass-shell" href="https://www.instagram.com/alphart.personalizados?igsh=c3J5ZDRjZDE2cnk4" target="_blank" rel="noopener noreferrer" aria-label="Ver Instagram de Alphart">
+            <i class="fa-brands fa-instagram" data-fallback="IG" aria-hidden="true"></i>
+            <span>Instagram</span>
+          </a>
+          <a class="social-card glass-shell" href="https://www.facebook.com/share/18qhKFFkcq/" target="_blank" rel="noopener noreferrer" aria-label="Ver Facebook de Alphart">
+            <i class="fa-brands fa-facebook-f" data-fallback="f" aria-hidden="true"></i>
+            <span>Facebook</span>
+          </a>
+          <a class="social-card glass-shell" href="https://www.tiktok.com/@alphart.personalizados?_r=1&_t=ZS-96iKLR0E7Mr" target="_blank" rel="noopener noreferrer" aria-label="Ver TikTok de Alphart">
+            <i class="fa-brands fa-tiktok" data-fallback="TT" aria-hidden="true"></i>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <article class="modal-card glass-shell" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button class="modal-close" type="button" aria-label="Cerrar producto" data-modal-close>
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal-media" id="modalProductMedia"></div>
+      <div class="modal-info">
+        <p class="eyebrow" id="modalProductCategory"></p>
+        <h2 id="modalProductTitle"></h2>
+        <p class="modal-price" id="modalProductPrice"></p>
+        <p class="modal-description" id="modalProductDescription"></p>
+        <a class="primary-action modal-action" id="modalWhatsAppLink" href="https://wa.me/message/RFY3EHKULJS5H1" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <span>Hacer pedido por WhatsApp</span>
+        </a>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
